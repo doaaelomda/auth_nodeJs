@@ -13,6 +13,9 @@ connectDB();
 // MiddleWare
 app.use(express.json());
 
+app.get('/',(req,res)=>{
+  res.send('hello in my first app by node js')
+})
 app.use('/api/auth',authRouter)
 app.listen(port, () => {
   console.log("Server work on Port :" + port);
